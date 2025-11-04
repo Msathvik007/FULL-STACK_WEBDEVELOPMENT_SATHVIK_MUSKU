@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.log
+venv/
+.env
+
+# Node.js
+node_modules/
+build/
+.parcel-cache/
+
+# General
+.DS_Store
+.vscode/
+*.sqlite3
+*.db
+*.tmp
+*.bak
+
+# Session Data (if applicable, adjust path if needed)
+session_data/
+
+# IDE specific (if applicable)
+.idea/
+.project/
+.settings/
+
+# Any other local environment files or sensitive data
